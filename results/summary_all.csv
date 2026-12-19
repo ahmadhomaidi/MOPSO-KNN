@@ -1,0 +1,57 @@
+dataset,method,n_seeds,macro_f1_mean,macro_f1_sd,min_recall_mean,min_recall_sd
+Fetal Health,MOPSO-KNN (knee),10,0.8374,0.0262,0.8885,0.0353
+Fetal Health,MOPSO-KNN (max Macro-F1),10,0.8549,0.0306,0.8214,0.0381
+Fetal Health,MOPSO-KNN (max Minority recall),10,0.7647,0.0522,0.9111,0.0415
+Fetal Health,"MOPSO-KNN (knee, no feature weights)",10,0.8079,0.0309,0.8602,0.0449
+Fetal Health,KNN (k via CV),10,0.8312,0.0285,0.7465,0.047
+Fetal Health,KNN distance-weighted (k via CV),10,0.8322,0.03,0.7302,0.0529
+Fetal Health,KNN balanced class-weight,10,0.8299,0.0255,0.7698,0.0594
+Fetal Health,SMOTE + KNN,10,0.8375,0.0288,0.7884,0.0414
+Fetal Health,Random Forest (balanced),10,0.8904,0.0231,0.8087,0.0359
+Fetal Health,KNN + threshold (max Macro-F1),10,0.8353,0.0304,0.7548,0.0584
+Fetal Health,KNN + threshold (knee),10,0.8304,0.025,0.8143,0.0667
+Fetal Health,Cost-sensitive HGB (balanced),10,0.9255,0.0151,0.8873,0.0277
+Fetal Health,MOPSO-HGB (knee),10,0.8206,0.0234,0.9267,0.0318
+Fetal Health,MOPSO-HGB (max Macro-F1),10,0.9021,0.0207,0.8784,0.04
+Thyroid Recurrence,MOPSO-KNN (knee),10,0.895,0.0528,0.9364,0.0862
+Thyroid Recurrence,MOPSO-KNN (max Macro-F1),10,0.8999,0.0422,0.8636,0.0711
+Thyroid Recurrence,MOPSO-KNN (max Minority recall),10,0.8573,0.0665,0.9318,0.094
+Thyroid Recurrence,"MOPSO-KNN (knee, no feature weights)",10,0.8633,0.0344,0.9045,0.05
+Thyroid Recurrence,KNN (k via CV),10,0.8697,0.0254,0.7545,0.0987
+Thyroid Recurrence,KNN distance-weighted (k via CV),10,0.8697,0.0254,0.7545,0.0987
+Thyroid Recurrence,KNN balanced class-weight,10,0.887,0.0358,0.8409,0.0915
+Thyroid Recurrence,SMOTE + KNN,10,0.8781,0.0288,0.85,0.0527
+Thyroid Recurrence,Random Forest (balanced),10,0.926,0.0276,0.85,0.0645
+Thyroid Recurrence,KNN + threshold (max Macro-F1),10,0.8743,0.0265,0.7727,0.0958
+Thyroid Recurrence,KNN + threshold (knee),10,0.8804,0.0322,0.8318,0.091
+Thyroid Recurrence,Cost-sensitive HGB (balanced),10,0.9296,0.0143,0.8864,0.0442
+Thyroid Recurrence,MOPSO-HGB (knee),10,0.915,0.0386,0.9318,0.0615
+Thyroid Recurrence,MOPSO-HGB (max Macro-F1),10,0.9274,0.0344,0.8955,0.0527
+Mammography,MOPSO-KNN (knee),10,0.774,0.0174,0.8314,0.0586
+Mammography,MOPSO-KNN (max Macro-F1),10,0.8327,0.026,0.6588,0.0687
+Mammography,MOPSO-KNN (max Minority recall),10,0.6085,0.021,0.9118,0.0416
+Mammography,"MOPSO-KNN (knee, no feature weights)",10,0.7644,0.0241,0.8314,0.0541
+Mammography,KNN (k via CV),10,0.8358,0.0446,0.6098,0.1068
+Mammography,KNN distance-weighted (k via CV),10,0.8313,0.0325,0.5961,0.0746
+Mammography,KNN balanced class-weight,10,0.8178,0.0416,0.6137,0.0978
+Mammography,SMOTE + KNN,10,0.7565,0.0165,0.7686,0.059
+Mammography,Random Forest (balanced),10,0.8034,0.0319,0.4882,0.0682
+Mammography,KNN + threshold (max Macro-F1),10,0.832,0.0338,0.6196,0.0966
+Mammography,KNN + threshold (knee),10,0.8249,0.0233,0.6961,0.0802
+Mammography,Cost-sensitive HGB (balanced),10,0.8471,0.0201,0.6824,0.0772
+Mammography,MOPSO-HGB (knee),10,0.6725,0.0387,0.8961,0.066
+Mammography,MOPSO-HGB (max Macro-F1),10,0.8343,0.0308,0.6608,0.0716
+Credit Card,MOPSO-KNN (knee),10,0.871,0.0163,0.8926,0.0247
+Credit Card,MOPSO-KNN (max Macro-F1),10,0.9504,0.0083,0.86,0.0285
+Credit Card,MOPSO-KNN (max Minority recall),10,0.7366,0.0154,0.9274,0.0235
+Credit Card,"MOPSO-KNN (knee, no feature weights)",10,0.8781,0.014,0.8979,0.0258
+Credit Card,KNN (k via CV),10,0.9418,0.0133,0.8232,0.0457
+Credit Card,KNN distance-weighted (k via CV),10,0.9412,0.0102,0.8242,0.0394
+Credit Card,KNN balanced class-weight,10,0.9346,0.0068,0.8537,0.0175
+Credit Card,SMOTE + KNN,10,0.8993,0.0109,0.8737,0.0222
+Credit Card,Random Forest (balanced),10,0.9504,0.0101,0.8389,0.0318
+Credit Card,KNN + threshold (max Macro-F1),10,0.9441,0.0085,0.8368,0.033
+Credit Card,KNN + threshold (knee),10,0.9276,0.0101,0.8621,0.0316
+Credit Card,Cost-sensitive HGB (balanced),10,0.955,0.0079,0.8663,0.0277
+Credit Card,MOPSO-HGB (knee),10,0.6356,0.0685,0.9558,0.0191
+Credit Card,MOPSO-HGB (max Macro-F1),10,0.9533,0.0077,0.8705,0.031

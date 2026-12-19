@@ -1,0 +1,10 @@
+Model,recall[No microcalcification],recall[Microcalcification]
+MOPSO-KNN (knee),0.963 ± 0.007,0.831 ± 0.059
+MOPSO-KNN (max Macro-F1),0.990 ± 0.003,0.659 ± 0.069
+MOPSO-KNN (max Minority recall),0.856 ± 0.022,0.912 ± 0.042
+"MOPSO-KNN (knee, no feature weights)",0.960 ± 0.010,0.831 ± 0.054
+KNN (k via CV),0.994 ± 0.002,0.610 ± 0.107
+KNN distance-weighted (k via CV),0.994 ± 0.002,0.596 ± 0.075
+KNN balanced class-weight,0.991 ± 0.003,0.614 ± 0.098
+SMOTE + KNN,0.963 ± 0.005,0.769 ± 0.059
+Random Forest (balanced),0.997 ± 0.002,0.488 ± 0.068

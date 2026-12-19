@@ -1,0 +1,12 @@
+{
+  "title": "MOPSO-KNN: code and results for multi-objective particle swarm optimization of class-weighted k-nearest neighbors on imbalanced tabular data",
+  "upload_type": "software",
+  "description": "<p>Streamlit application, experiment scripts, per-repetition results, and figures supporting the manuscript <em>Multi-Objective Particle Swarm Optimization of Class-Weighted k-Nearest Neighbors for Imbalanced Tabular Classification</em>. Four public datasets (Fetal Health, Thyroid Recurrence, Mammography, Credit Card Fraud), ten stratified hold-out repetitions, seven competing methods. Raw datasets are not redistributed; see data/README.md.</p>",
+  "creators": [
+    {"name": "[FAMILY NAME], [GIVEN NAME]", "affiliation": "[AFFILIATION]"}
+  ],
+  "license": "MIT",
+  "keywords": ["imbalanced classification", "k-nearest neighbors", "minority recall", "multi-objective optimization", "particle swarm optimization"],
+  "access_right": "open",
+  "language": "eng"
+}

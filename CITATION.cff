@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "MOPSO-KNN: Multi-objective particle swarm optimization of class-weighted k-nearest neighbors for imbalanced tabular classification (code and results)"
+type: software
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+authors:
+  - family-names: "[FAMILY NAME]"
+    given-names: "[GIVEN NAME]"
+    affiliation: "[AFFILIATION]"
+    email: "[EMAIL]"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/[USER]/mopso-knn-imbalanced"
+keywords:
+  - imbalanced classification
+  - k-nearest neighbors
+  - minority recall
+  - multi-objective optimization
+  - particle swarm optimization
+# After Zenodo mints the DOI, add:  doi: "10.5281/zenodo.XXXXXXX"

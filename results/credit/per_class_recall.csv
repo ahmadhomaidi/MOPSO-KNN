@@ -1,0 +1,10 @@
+Model,recall[Legitimate],recall[Fraud]
+MOPSO-KNN (knee),0.978 ± 0.005,0.893 ± 0.025
+MOPSO-KNN (max Macro-F1),0.998 ± 0.001,0.860 ± 0.029
+MOPSO-KNN (max Minority recall),0.920 ± 0.010,0.927 ± 0.024
+"MOPSO-KNN (knee, no feature weights)",0.979 ± 0.004,0.898 ± 0.026
+KNN (k via CV),0.999 ± 0.001,0.823 ± 0.046
+KNN distance-weighted (k via CV),0.998 ± 0.001,0.824 ± 0.039
+KNN balanced class-weight,0.995 ± 0.001,0.854 ± 0.018
+SMOTE + KNN,0.986 ± 0.002,0.874 ± 0.022
+Random Forest (balanced),0.999 ± 0.001,0.839 ± 0.032

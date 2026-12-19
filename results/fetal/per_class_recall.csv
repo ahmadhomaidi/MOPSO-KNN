@@ -1,0 +1,10 @@
+Model,recall[Normal],recall[Suspect],recall[Pathological]
+MOPSO-KNN (knee),0.897 ± 0.017,0.883 ± 0.071,0.894 ± 0.066
+MOPSO-KNN (max Macro-F1),0.949 ± 0.016,0.783 ± 0.050,0.860 ± 0.044
+MOPSO-KNN (max Minority recall),0.795 ± 0.059,0.888 ± 0.068,0.934 ± 0.054
+"MOPSO-KNN (knee, no feature weights)",0.881 ± 0.022,0.860 ± 0.060,0.860 ± 0.069
+KNN (k via CV),0.959 ± 0.007,0.684 ± 0.060,0.809 ± 0.063
+KNN distance-weighted (k via CV),0.968 ± 0.012,0.660 ± 0.068,0.800 ± 0.065
+KNN balanced class-weight,0.948 ± 0.026,0.714 ± 0.070,0.826 ± 0.071
+SMOTE + KNN,0.947 ± 0.013,0.748 ± 0.048,0.829 ± 0.054
+Random Forest (balanced),0.982 ± 0.006,0.734 ± 0.058,0.883 ± 0.053
